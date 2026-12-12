@@ -1,6 +1,6 @@
 # Semaphore
 
-A [Semaphore](https://en.wikipedia.org/wiki/Semaphore_(programming)) implementation in C.
+A [Semaphore](https://en.wikipedia.org/wiki/Semaphore_(programming)) implementation.
 
 ## Getting Started
 
